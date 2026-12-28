@@ -1,0 +1,156 @@
+[
+ {
+  "test": "locality",
+  "case": "square",
+  "budget": 106,
+  "notr_edges": 99,
+  "notr_dofs": 2108,
+  "notr_Eh": 0.12512345201343333,
+  "obs_edges": 99,
+  "obs_dofs": 2120,
+  "obs_Eh": 0.04962512694180187
+ },
+ {
+  "test": "locality",
+  "case": "square",
+  "budget": 211,
+  "notr_edges": 198,
+  "notr_dofs": 2294,
+  "notr_Eh": 0.09831167554065591,
+  "obs_edges": 198,
+  "obs_dofs": 2318,
+  "obs_Eh": 0.02322107804394319
+ },
+ {
+  "test": "locality",
+  "case": "square",
+  "budget": 422,
+  "notr_edges": 396,
+  "notr_dofs": 2666,
+  "notr_Eh": 0.06630610126935162,
+  "obs_edges": 396,
+  "obs_dofs": 2714,
+  "obs_Eh": 0.014071523645666158
+ },
+ {
+  "test": "locality",
+  "case": "strip",
+  "budget": 106,
+  "notr_edges": 99,
+  "notr_dofs": 19964,
+  "notr_Eh": 0.11045873593882426,
+  "obs_edges": 99,
+  "obs_dofs": 19976,
+  "obs_Eh": 0.04907394373625164
+ },
+ {
+  "test": "locality",
+  "case": "strip",
+  "budget": 211,
+  "notr_edges": 198,
+  "notr_dofs": 20150,
+  "notr_Eh": 0.09384888374820036,
+  "obs_edges": 198,
+  "obs_dofs": 20174,
+  "obs_Eh": 0.023220933871287895
+ },
+ {
+  "test": "locality",
+  "case": "strip",
+  "budget": 422,
+  "notr_edges": 396,
+  "notr_dofs": 20522,
+  "notr_Eh": 0.0758993234778329,
+  "obs_edges": 396,
+  "obs_dofs": 20570,
+  "obs_Eh": 0.014071522042654069
+ },
+ {
+  "test": "locality",
+  "case": "strip",
+  "budget": 800,
+  "notr_edges": 783,
+  "notr_dofs": 21284,
+  "notr_Eh": 0.06370549184433018,
+  "obs_edges": 783,
+  "obs_dofs": 21344,
+  "obs_Eh": 0.013997136189470679
+ },
+ {
+  "test": "locality",
+  "case": "strip",
+  "budget": 1600,
+  "notr_edges": 1590,
+  "notr_dofs": 22870,
+  "notr_Eh": 0.04616004451410266,
+  "obs_edges": 1590,
+  "obs_dofs": 22958,
+  "obs_Eh": 0.013997132967938995
+ },
+ {
+  "test": "bl",
+  "case": "regular",
+  "frac": 0.1,
+  "notr_edges": 198,
+  "notr_dofs": 2294,
+  "notr_Eh": 0.13854942000256942,
+  "obs_edges": 198,
+  "obs_dofs": 2294,
+  "obs_Eh": 0.12671536868917974
+ },
+ {
+  "test": "bl",
+  "case": "regular",
+  "frac": 0.2,
+  "notr_edges": 396,
+  "notr_dofs": 2666,
+  "notr_Eh": 0.10455885888421668,
+  "obs_edges": 396,
+  "obs_dofs": 2676,
+  "obs_Eh": 0.08420122791157891
+ },
+ {
+  "test": "bl",
+  "case": "regular",
+  "frac": 0.3,
+  "notr_edges": 627,
+  "notr_dofs": 3100,
+  "notr_Eh": 0.05190177570563035,
+  "obs_edges": 627,
+  "obs_dofs": 3100,
+  "obs_Eh": 0.05190177570563035
+ },
+ {
+  "test": "bl",
+  "case": "perturbed",
+  "frac": 0.1,
+  "notr_edges": 198,
+  "notr_dofs": 2294,
+  "notr_Eh": 0.14843135909394303,
+  "obs_edges": 198,
+  "obs_dofs": 2288,
+  "obs_Eh": 0.12305341387366404
+ },
+ {
+  "test": "bl",
+  "case": "perturbed",
+  "frac": 0.2,
+  "notr_edges": 396,
+  "notr_dofs": 2666,
+  "notr_Eh": 0.1084946980917944,
+  "obs_edges": 396,
+  "obs_dofs": 2676,
+  "obs_Eh": 0.08020676618365434
+ },
+ {
+  "test": "bl",
+  "case": "perturbed",
+  "frac": 0.3,
+  "notr_edges": 627,
+  "notr_dofs": 3100,
+  "notr_Eh": 0.05296139312748427,
+  "obs_edges": 627,
+  "obs_dofs": 3110,
+  "obs_Eh": 0.04865230714536014
+ }
+]

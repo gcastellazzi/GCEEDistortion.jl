@@ -1,0 +1,37 @@
+{
+  "runs": 56,
+  "levels": [
+    1,
+    2
+  ],
+  "distortions": [
+    0,
+    0.25,
+    0.5,
+    0.7,
+    0.85,
+    0.95,
+    0.98
+  ],
+  "fields": [
+    "0.001*x^2*e_y",
+    "0.001*y^2*e_x"
+  ],
+  "material": {
+    "E": 1,
+    "nu": 0.3
+  },
+  "geometry": "fixed 4x3x0.3 wall with skewed parallelogram opening; straight edges and planar faces",
+  "boundary": "exact nodal displacement on all boundary surfaces; no traction-free opening",
+  "transition": "Q1 plus piecewise linear edge hats, tensor P1 through thickness; split quadrature",
+  "validity": "0 <= delta < 1, proved by positive horizontal map derivative and corner determinants",
+  "quadrature": 10,
+  "independent_norm_relative_defect": 3.885780586188048e-15,
+  "max_oracle_relative_defect": 7.771561172376096e-16,
+  "max_relative_algebraic_residual": 1.2436541186979642e-15,
+  "limitations": [
+    "Diagnostic fields, not a traction-loaded masonry wall.",
+    "Empirical error threshold is field, material, mesh and norm dependent.",
+    "Quadratic spectral diagnostic is restricted to centered homogeneous quadratic vector fields."
+  ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "case": "boundary layer, perturbed",
+  "spearman": 0.931660258390248,
+  "ratio_median": 1.3542347271853319,
+  "ratio_p10": -4.502575613781642,
+  "ratio_p90": 4.3175584238245905,
+  "dir_agree": 1.0,
+  "aspect_max": 2.579631414570119,
+  "angle_min": 45.03734185816586
+ },
+ {
+  "case": "plate, uniform O-grid",
+  "spearman": 0.9635039892297192,
+  "ratio_median": 0.8356936025198861,
+  "ratio_p10": 0.40329238804798295,
+  "ratio_p90": 1.5827240008317707,
+  "dir_agree": 0.9762845849802372,
+  "aspect_max": 2.9939875482120426,
+  "angle_min": 47.031910286664576
+ },
+ {
+  "case": "plate, graded O-grid g=3",
+  "spearman": 0.9277909048823905,
+  "ratio_median": 0.7670965719174372,
+  "ratio_p10": 0.40030479146362724,
+  "ratio_p90": 1.4093047034750392,
+  "dir_agree": 0.868,
+  "aspect_max": 217.43200597950957,
+  "angle_min": 47.4276458782305
+ },
+ {
+  "case": "sheared and stretched grid",
+  "spearman": 0.8819908461639125,
+  "ratio_median": 10.16157377325823,
+  "ratio_p10": 4.323710775084662,
+  "ratio_p90": 14.979093377654758,
+  "dir_agree": 0.8881118881118881,
+  "aspect_max": 1.193099972543797,
+  "angle_min": 17.354024636261226
+ }
+]

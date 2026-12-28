@@ -1,0 +1,87 @@
+{
+  "channels": [
+    "x2",
+    "y2",
+    "z2",
+    "xy",
+    "yz",
+    "zx"
+  ],
+  "quotient_representatives": [
+    "eta**2*xi**2",
+    "eta**2*zeta**2",
+    "xi**2*zeta**2",
+    "eta*xi**2*zeta**2",
+    "eta**2*xi*zeta**2",
+    "eta**2*xi**2*zeta",
+    "eta**2*xi**2*zeta**2"
+  ],
+  "C_normalized_by_4_over_h2": [
+    [
+      "a1**2",
+      "a2**2",
+      "a3**2",
+      "a1*a2",
+      "a2*a3",
+      "a1*a3"
+    ],
+    [
+      "b1**2",
+      "b2**2",
+      "b3**2",
+      "b1*b2",
+      "b2*b3",
+      "b1*b3"
+    ],
+    [
+      "c1**2",
+      "c2**2",
+      "c3**2",
+      "c1*c2",
+      "c2*c3",
+      "c1*c3"
+    ],
+    [
+      "2*c1*d1",
+      "2*c2*d2",
+      "2*c3*d3",
+      "c1*d2 + c2*d1",
+      "c2*d3 + c3*d2",
+      "c1*d3 + c3*d1"
+    ],
+    [
+      "2*b1*d1",
+      "2*b2*d2",
+      "2*b3*d3",
+      "b1*d2 + b2*d1",
+      "b2*d3 + b3*d2",
+      "b1*d3 + b3*d1"
+    ],
+    [
+      "2*a1*d1",
+      "2*a2*d2",
+      "2*a3*d3",
+      "a1*d2 + a2*d1",
+      "a2*d3 + a3*d2",
+      "a1*d3 + a3*d1"
+    ],
+    [
+      "d1**2",
+      "d2**2",
+      "d3**2",
+      "d1*d2",
+      "d2*d3",
+      "d1*d3"
+    ]
+  ],
+  "rank_witnesses": {
+    "all_four": 6,
+    "three_bilinear": 3,
+    "trilinear_only": 1,
+    "affine": 0
+  },
+  "witness": "A=epsilon e1, B=epsilon e2, C=epsilon e3, D=epsilon (1,1,1)",
+  "normalized_minor_determinant": "2*epsilon**12",
+  "validity_derivative_one_norm_bound_at_epsilon_1_over_20": "1/4",
+  "H27_rank": 0
+}

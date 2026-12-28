@@ -1,0 +1,200 @@
+[
+ {
+  "case": "square",
+  "strategy": "Q4",
+  "budget": 0,
+  "edges": 0,
+  "dofs": 1922,
+  "Eh": 0.15478645728424034,
+  "trans": 0,
+  "cells": 0,
+  "extent": 0.0
+ },
+ {
+  "case": "square",
+  "strategy": "obstruction",
+  "budget": 106,
+  "edges": 106,
+  "dofs": 2134,
+  "Eh": 0.04730122871500091,
+  "trans": 32,
+  "cells": 82,
+  "extent": 0.140625
+ },
+ {
+  "case": "square",
+  "strategy": "no-transition",
+  "budget": 106,
+  "edges": 99,
+  "dofs": 2108,
+  "Eh": 0.12512345201343333,
+  "trans": 0,
+  "cells": 94,
+  "extent": 0.484375
+ },
+ {
+  "case": "square",
+  "strategy": "obstruction",
+  "budget": 211,
+  "edges": 211,
+  "dofs": 2344,
+  "Eh": 0.020423523469070993,
+  "trans": 44,
+  "cells": 145,
+  "extent": 0.203125
+ },
+ {
+  "case": "square",
+  "strategy": "no-transition",
+  "budget": 211,
+  "edges": 198,
+  "dofs": 2294,
+  "Eh": 0.09831167554065591,
+  "trans": 0,
+  "cells": 184,
+  "extent": 0.484375
+ },
+ {
+  "case": "square",
+  "strategy": "obstruction",
+  "budget": 422,
+  "edges": 422,
+  "dofs": 2766,
+  "Eh": 0.014021232075780496,
+  "trans": 64,
+  "cells": 256,
+  "extent": 0.265625
+ },
+ {
+  "case": "square",
+  "strategy": "no-transition",
+  "budget": 422,
+  "edges": 396,
+  "dofs": 2666,
+  "Eh": 0.06630610126935162,
+  "trans": 0,
+  "cells": 348,
+  "extent": 0.484375
+ },
+ {
+  "case": "strip",
+  "strategy": "Q4",
+  "budget": 0,
+  "edges": 0,
+  "dofs": 19778,
+  "Eh": 0.1547863036032983,
+  "trans": 0,
+  "cells": 0,
+  "extent": 0.0
+ },
+ {
+  "case": "strip",
+  "strategy": "obstruction",
+  "budget": 106,
+  "edges": 106,
+  "dofs": 19990,
+  "Eh": 0.04730085662317695,
+  "trans": 32,
+  "cells": 82,
+  "extent": 0.140625
+ },
+ {
+  "case": "strip",
+  "strategy": "no-transition",
+  "budget": 106,
+  "edges": 99,
+  "dofs": 19964,
+  "Eh": 0.11045873593882426,
+  "trans": 0,
+  "cells": 96,
+  "extent": 0.484375
+ },
+ {
+  "case": "strip",
+  "strategy": "obstruction",
+  "budget": 211,
+  "edges": 211,
+  "dofs": 20200,
+  "Eh": 0.018958259236172278,
+  "trans": 44,
+  "cells": 145,
+  "extent": 0.203125
+ },
+ {
+  "case": "strip",
+  "strategy": "no-transition",
+  "budget": 211,
+  "edges": 198,
+  "dofs": 20150,
+  "Eh": 0.09384888374820036,
+  "trans": 0,
+  "cells": 192,
+  "extent": 0.484375
+ },
+ {
+  "case": "strip",
+  "strategy": "obstruction",
+  "budget": 422,
+  "edges": 422,
+  "dofs": 20622,
+  "Eh": 0.014021231837604358,
+  "trans": 64,
+  "cells": 256,
+  "extent": 0.265625
+ },
+ {
+  "case": "strip",
+  "strategy": "no-transition",
+  "budget": 422,
+  "edges": 396,
+  "dofs": 20522,
+  "Eh": 0.0758993234778329,
+  "trans": 0,
+  "cells": 384,
+  "extent": 0.484375
+ },
+ {
+  "case": "strip",
+  "strategy": "obstruction",
+  "budget": 800,
+  "edges": 800,
+  "Eh": 0.013997135591976894,
+  "trans": 78,
+  "cells": 433,
+  "xmin": 4.671875,
+  "xmax": 5.328125
+ },
+ {
+  "case": "strip",
+  "strategy": "no-transition",
+  "budget": 800,
+  "edges": 783,
+  "Eh": 0.06370549184433018,
+  "trans": 0,
+  "cells": 754,
+  "xmin": 0.015625,
+  "xmax": 9.984375
+ },
+ {
+  "case": "strip",
+  "strategy": "obstruction",
+  "budget": 1600,
+  "edges": 1600,
+  "Eh": 0.01399713296792597,
+  "trans": 100,
+  "cells": 848,
+  "xmin": 4.515625,
+  "xmax": 5.484375
+ },
+ {
+  "case": "strip",
+  "strategy": "no-transition",
+  "budget": 1600,
+  "edges": 1590,
+  "Eh": 0.04616004451410266,
+  "trans": 0,
+  "cells": 1511,
+  "xmin": 0.015625,
+  "xmax": 9.984375
+ }
+]

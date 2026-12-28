@@ -1,0 +1,44 @@
+{
+  "criterion": "20% increase in patch FEM energy error; n=1; wall_x; transition",
+  "bracket": [
+    0.64453125,
+    0.6453125
+  ],
+  "evaluations": [
+    {
+      "delta": 0.6,
+      "patch_amplification": 1.16735135463274
+    },
+    {
+      "delta": 0.6499999999999999,
+      "patch_amplification": 1.2038929220626575
+    },
+    {
+      "delta": 0.625,
+      "patch_amplification": 1.185214367272675
+    },
+    {
+      "delta": 0.6375,
+      "patch_amplification": 1.1944517967470514
+    },
+    {
+      "delta": 0.6437499999999999,
+      "patch_amplification": 1.1991469031854294
+    },
+    {
+      "delta": 0.6468749999999999,
+      "patch_amplification": 1.201513548887191
+    },
+    {
+      "delta": 0.6453125,
+      "patch_amplification": 1.2003286350807214
+    },
+    {
+      "delta": 0.64453125,
+      "patch_amplification": 1.1997373713898853
+    }
+  ],
+  "q_SJ_at_lower": 0.8405378104932526,
+  "q_ICN_at_lower": 0.42100953621637915,
+  "worst_quadratic_at_lower": 2.783665643118844
+}

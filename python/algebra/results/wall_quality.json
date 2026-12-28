@@ -1,0 +1,254 @@
+[
+  {
+    "n": 1,
+    "distortion": 0,
+    "mesh": "transition",
+    "q_SJ": 0.95782628522115,
+    "q_ICN": 0.49581728539278436,
+    "certified_det_min": 0.0008203124999999987,
+    "worst_transition_quadratic": 2.528312606593604
+  },
+  {
+    "n": 1,
+    "distortion": 0,
+    "mesh": "fine",
+    "q_SJ": 0.95782628522115,
+    "q_ICN": 0.8050267726428904,
+    "certified_det_min": 0.0008203124999999987,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 1,
+    "distortion": 0.25,
+    "mesh": "transition",
+    "q_SJ": 0.95782628522115,
+    "q_ICN": 0.49581728539278436,
+    "certified_det_min": 0.0008203124999999987,
+    "worst_transition_quadratic": 2.570174768647708
+  },
+  {
+    "n": 1,
+    "distortion": 0.25,
+    "mesh": "fine",
+    "q_SJ": 0.95782628522115,
+    "q_ICN": 0.8050267726428904,
+    "certified_det_min": 0.0008203124999999987,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 1,
+    "distortion": 0.5,
+    "mesh": "transition",
+    "q_SJ": 0.8944271909999152,
+    "q_ICN": 0.45401355612652955,
+    "certified_det_min": 0.0005859375000000001,
+    "worst_transition_quadratic": 2.690006652377526
+  },
+  {
+    "n": 1,
+    "distortion": 0.5,
+    "mesh": "fine",
+    "q_SJ": 0.8944271909999152,
+    "q_ICN": 0.7335277590494675,
+    "certified_det_min": 0.0005859375000000001,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 1,
+    "distortion": 0.7,
+    "mesh": "transition",
+    "q_SJ": 0.8192319205190398,
+    "q_ICN": 0.4090219144297953,
+    "certified_det_min": 0.0003515624999999998,
+    "worst_transition_quadratic": 2.8235806200404197
+  },
+  {
+    "n": 1,
+    "distortion": 0.7,
+    "mesh": "fine",
+    "q_SJ": 0.8192319205190398,
+    "q_ICN": 0.47765694825504834,
+    "certified_det_min": 0.0003515624999999998,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 1,
+    "distortion": 0.85,
+    "mesh": "transition",
+    "q_SJ": 0.7619393177594587,
+    "q_ICN": 0.23069984923577488,
+    "certified_det_min": 0.00017578124999999989,
+    "worst_transition_quadratic": 2.9521585975543028
+  },
+  {
+    "n": 1,
+    "distortion": 0.85,
+    "mesh": "fine",
+    "q_SJ": 0.7619393177594587,
+    "q_ICN": 0.23069984923577488,
+    "certified_det_min": 0.00017578124999999989,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 1,
+    "distortion": 0.95,
+    "mesh": "transition",
+    "q_SJ": 0.7249994335944133,
+    "q_ICN": 0.07208078728740241,
+    "certified_det_min": 5.859374999999979e-05,
+    "worst_transition_quadratic": 3.1211549428682495
+  },
+  {
+    "n": 1,
+    "distortion": 0.95,
+    "mesh": "fine",
+    "q_SJ": 0.7249994335944133,
+    "q_ICN": 0.07208078728740241,
+    "certified_det_min": 5.859374999999979e-05,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 1,
+    "distortion": 0.98,
+    "mesh": "transition",
+    "q_SJ": 0.7142128391425068,
+    "q_ICN": 0.028118537543002715,
+    "certified_det_min": 2.343750000000002e-05,
+    "worst_transition_quadratic": 3.233798105383823
+  },
+  {
+    "n": 1,
+    "distortion": 0.98,
+    "mesh": "fine",
+    "q_SJ": 0.7142128391425068,
+    "q_ICN": 0.028118537543002715,
+    "certified_det_min": 2.343750000000002e-05,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0,
+    "mesh": "transition",
+    "q_SJ": 0.9578262852211492,
+    "q_ICN": 0.49581728539278425,
+    "certified_det_min": 0.0001025390624999998,
+    "worst_transition_quadratic": 2.5162200890965125
+  },
+  {
+    "n": 2,
+    "distortion": 0,
+    "mesh": "fine",
+    "q_SJ": 0.9578262852211492,
+    "q_ICN": 0.8050267726428904,
+    "certified_det_min": 0.0001025390624999998,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0.25,
+    "mesh": "transition",
+    "q_SJ": 0.9578262852211492,
+    "q_ICN": 0.49581728539278425,
+    "certified_det_min": 0.0001025390624999998,
+    "worst_transition_quadratic": 2.466220871101422
+  },
+  {
+    "n": 2,
+    "distortion": 0.25,
+    "mesh": "fine",
+    "q_SJ": 0.9578262852211492,
+    "q_ICN": 0.8050267726428904,
+    "certified_det_min": 0.0001025390624999998,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0.5,
+    "mesh": "transition",
+    "q_SJ": 0.8944271909999149,
+    "q_ICN": 0.45401355612652955,
+    "certified_det_min": 7.324218749999993e-05,
+    "worst_transition_quadratic": 2.563929512239317
+  },
+  {
+    "n": 2,
+    "distortion": 0.5,
+    "mesh": "fine",
+    "q_SJ": 0.8944271909999149,
+    "q_ICN": 0.7335277590494675,
+    "certified_det_min": 7.324218749999993e-05,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0.7,
+    "mesh": "transition",
+    "q_SJ": 0.8192319205190393,
+    "q_ICN": 0.4090219144297952,
+    "certified_det_min": 4.3945312499999964e-05,
+    "worst_transition_quadratic": 2.696618818371928
+  },
+  {
+    "n": 2,
+    "distortion": 0.7,
+    "mesh": "fine",
+    "q_SJ": 0.8192319205190393,
+    "q_ICN": 0.4776569482550476,
+    "certified_det_min": 4.3945312499999964e-05,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0.85,
+    "mesh": "transition",
+    "q_SJ": 0.761939317759458,
+    "q_ICN": 0.2306998492357737,
+    "certified_det_min": 2.1972656249999904e-05,
+    "worst_transition_quadratic": 2.9912976283368597
+  },
+  {
+    "n": 2,
+    "distortion": 0.85,
+    "mesh": "fine",
+    "q_SJ": 0.761939317759458,
+    "q_ICN": 0.2306998492357737,
+    "certified_det_min": 2.1972656249999904e-05,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0.95,
+    "mesh": "transition",
+    "q_SJ": 0.7249994335944128,
+    "q_ICN": 0.07208078728740173,
+    "certified_det_min": 7.324218749999972e-06,
+    "worst_transition_quadratic": 4.106993424341712
+  },
+  {
+    "n": 2,
+    "distortion": 0.95,
+    "mesh": "fine",
+    "q_SJ": 0.7249994335944128,
+    "q_ICN": 0.07208078728740173,
+    "certified_det_min": 7.324218749999972e-06,
+    "worst_transition_quadratic": null
+  },
+  {
+    "n": 2,
+    "distortion": 0.98,
+    "mesh": "transition",
+    "q_SJ": 0.7142128391425062,
+    "q_ICN": 0.02811853754300145,
+    "certified_det_min": 2.929687499999939e-06,
+    "worst_transition_quadratic": 4.697302281120187
+  },
+  {
+    "n": 2,
+    "distortion": 0.98,
+    "mesh": "fine",
+    "q_SJ": 0.7142128391425062,
+    "q_ICN": 0.02811853754300145,
+    "certified_det_min": 2.929687499999939e-06,
+    "worst_transition_quadratic": null
+  }
+]

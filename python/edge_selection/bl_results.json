@@ -1,0 +1,322 @@
+[
+ {
+  "mesh": "regular",
+  "strategy": "Q4",
+  "frac": 0,
+  "edges": 0,
+  "dofs": 1922,
+  "Eh": 0.17578465617503514,
+  "EI": 0.17579460534694122,
+  "trans": 0
+ },
+ {
+  "mesh": "regular",
+  "strategy": "all-x",
+  "frac": 0.5,
+  "edges": 1056,
+  "dofs": 3906,
+  "Eh": 0.014481886898240391,
+  "EI": 0.014485329546928835,
+  "trans": 0
+ },
+ {
+  "mesh": "regular",
+  "strategy": "all-y",
+  "frac": 0.5,
+  "edges": 1056,
+  "dofs": 3906,
+  "Eh": 0.17578445135494636,
+  "EI": 0.17579442450148847,
+  "trans": 0
+ },
+ {
+  "mesh": "regular",
+  "strategy": "obstruction",
+  "frac": 0.1,
+  "edges": 211,
+  "dofs": 2318,
+  "Eh": 0.12349156365707549,
+  "EI": 0.12368854922778094,
+  "trans": 13
+ },
+ {
+  "mesh": "regular",
+  "strategy": "no-transition",
+  "frac": 0.1,
+  "edges": 198,
+  "dofs": 2294,
+  "Eh": 0.13854942000256942,
+  "EI": 0.13855791578628415,
+  "trans": 0
+ },
+ {
+  "mesh": "regular",
+  "strategy": "indicator",
+  "frac": 0.1,
+  "edges": 210,
+  "dofs": 2312,
+  "Eh": 0.15012241375510782,
+  "EI": 0.15047735391346834,
+  "trans": 108
+ },
+ {
+  "mesh": "regular",
+  "strategy": "zone",
+  "frac": 0.1,
+  "edges": 210,
+  "dofs": 2310,
+  "Eh": 0.15799207893180714,
+  "EI": 0.15819675234768127,
+  "trans": 22
+ },
+ {
+  "mesh": "regular",
+  "strategy": "obstruction",
+  "frac": 0.2,
+  "edges": 422,
+  "dofs": 2728,
+  "Eh": 0.07979102703890345,
+  "EI": 0.080059090899634,
+  "trans": 19
+ },
+ {
+  "mesh": "regular",
+  "strategy": "no-transition",
+  "frac": 0.2,
+  "edges": 396,
+  "dofs": 2666,
+  "Eh": 0.10455885888421668,
+  "EI": 0.10456554711068841,
+  "trans": 0
+ },
+ {
+  "mesh": "regular",
+  "strategy": "indicator",
+  "frac": 0.2,
+  "edges": 421,
+  "dofs": 2718,
+  "Eh": 0.12752246550624804,
+  "EI": 0.12791490440506795,
+  "trans": 167
+ },
+ {
+  "mesh": "regular",
+  "strategy": "zone",
+  "frac": 0.2,
+  "edges": 421,
+  "dofs": 2720,
+  "Eh": 0.1416797023453984,
+  "EI": 0.14191094192727155,
+  "trans": 32
+ },
+ {
+  "mesh": "regular",
+  "strategy": "obstruction",
+  "frac": 0.3,
+  "edges": 634,
+  "dofs": 3114,
+  "Eh": 0.05057868217182588,
+  "EI": 0.05059788323250155,
+  "trans": 2
+ },
+ {
+  "mesh": "regular",
+  "strategy": "no-transition",
+  "frac": 0.3,
+  "edges": 627,
+  "dofs": 3100,
+  "Eh": 0.05190177570563035,
+  "EI": 0.0519057989726583,
+  "trans": 0
+ },
+ {
+  "mesh": "regular",
+  "strategy": "indicator",
+  "frac": 0.3,
+  "edges": 633,
+  "dofs": 3134,
+  "Eh": 0.10815381047451145,
+  "EI": 0.10850021164093707,
+  "trans": 231
+ },
+ {
+  "mesh": "regular",
+  "strategy": "zone",
+  "frac": 0.3,
+  "edges": 634,
+  "dofs": 3134,
+  "Eh": 0.12303568256398806,
+  "EI": 0.12337466067819178,
+  "trans": 40
+ },
+ {
+  "mesh": "regular",
+  "strategy": "Q8",
+  "frac": 1,
+  "edges": 2112,
+  "dofs": 5890,
+  "Eh": 0.014479882560500416,
+  "EI": 0.014483134633284753,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "Q4",
+  "frac": 0,
+  "edges": 0,
+  "dofs": 1922,
+  "Eh": 0.1870617182371299,
+  "EI": 0.18917379982046045,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "all-x",
+  "frac": 0.5,
+  "edges": 1056,
+  "dofs": 3906,
+  "Eh": 0.018037325709205104,
+  "EI": 0.01862320392825777,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "all-y",
+  "frac": 0.5,
+  "edges": 1056,
+  "dofs": 3906,
+  "Eh": 0.18640872451455118,
+  "EI": 0.18915568385268364,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "obstruction",
+  "frac": 0.1,
+  "edges": 211,
+  "dofs": 2312,
+  "Eh": 0.11978152230845301,
+  "EI": 0.12156939011387889,
+  "trans": 34
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "no-transition",
+  "frac": 0.1,
+  "edges": 198,
+  "dofs": 2294,
+  "Eh": 0.14843135909394303,
+  "EI": 0.15009314422096112,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "indicator",
+  "frac": 0.1,
+  "edges": 209,
+  "dofs": 2326,
+  "Eh": 0.14615792125493277,
+  "EI": 0.14854480904825373,
+  "trans": 138
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "zone",
+  "frac": 0.1,
+  "edges": 210,
+  "dofs": 2310,
+  "Eh": 0.1671050731697516,
+  "EI": 0.16922466807753106,
+  "trans": 22
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "obstruction",
+  "frac": 0.2,
+  "edges": 422,
+  "dofs": 2726,
+  "Eh": 0.07549396414152437,
+  "EI": 0.07658583536583007,
+  "trans": 38
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "no-transition",
+  "frac": 0.2,
+  "edges": 396,
+  "dofs": 2666,
+  "Eh": 0.1084946980917944,
+  "EI": 0.10973936060938179,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "indicator",
+  "frac": 0.2,
+  "edges": 420,
+  "dofs": 2728,
+  "Eh": 0.12111466453094942,
+  "EI": 0.12324119032822722,
+  "trans": 212
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "zone",
+  "frac": 0.2,
+  "edges": 421,
+  "dofs": 2720,
+  "Eh": 0.14895249841562572,
+  "EI": 0.15096984689541754,
+  "trans": 34
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "obstruction",
+  "frac": 0.3,
+  "edges": 634,
+  "dofs": 3122,
+  "Eh": 0.048254580647256795,
+  "EI": 0.04895096673602539,
+  "trans": 32
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "no-transition",
+  "frac": 0.3,
+  "edges": 627,
+  "dofs": 3100,
+  "Eh": 0.05296139312748427,
+  "EI": 0.05369078602959303,
+  "trans": 0
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "indicator",
+  "frac": 0.3,
+  "edges": 634,
+  "dofs": 3148,
+  "Eh": 0.09919389802053125,
+  "EI": 0.1012619829328674,
+  "trans": 310
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "zone",
+  "frac": 0.3,
+  "edges": 634,
+  "dofs": 3134,
+  "Eh": 0.13142094320716705,
+  "EI": 0.13341051411589047,
+  "trans": 40
+ },
+ {
+  "mesh": "perturbed",
+  "strategy": "Q8",
+  "frac": 1,
+  "edges": 2112,
+  "dofs": 5890,
+  "Eh": 0.016898563985541865,
+  "EI": 0.0172109533031828,
+  "trans": 0
+ }
+]

@@ -1,0 +1,19 @@
+{
+  "single_cell_map": "F=(q+(t,t,t/2)*prod(q))/2",
+  "single_cell_validity": "sum(abs(p)) <= .75 < 1",
+  "single_cell_gram_quadrature": 10,
+  "check_quadrature": 14,
+  "mesh_quadrature": 7,
+  "single_cell_quality_grid": 17,
+  "single_cell_quality_check_grid": 33,
+  "mesh_quality_grid": 9,
+  "mesh_quality_check_grid": 17,
+  "maximum_absolute_sample_minimum_change": 0.0,
+  "maximum_relative_quadrature_error_change": 7.720490913243339e-13,
+  "maximum_H20_rank_one_factorization_defect": 3.0357660829594124e-17,
+  "mesh_geometry_bound": 0.6347580532956854,
+  "seed": 17,
+  "n": 8,
+  "metric_note": "Sampled minima, not certified global minima; cube target.",
+  "oracle_note": "Exact Taylor derivatives; interpolation error, not guaranteed FEM error bound."
+}

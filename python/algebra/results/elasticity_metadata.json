@@ -1,0 +1,34 @@
+{
+  "material": "homogeneous isotropic small-strain elasticity",
+  "young": 1,
+  "main_poisson": 0.3,
+  "main_levels": [
+    2,
+    4,
+    8
+  ],
+  "sensitivity_poisson": 0.49,
+  "sensitivity_levels": [
+    4
+  ],
+  "boundary": "exact nodal displacement on the entire boundary; no tractions",
+  "displacement_scale": 0.001,
+  "geometry": "shared trilinear vertex maps; enriched nodes sampled on map",
+  "amplitude": [
+    0,
+    0.12
+  ],
+  "seed": 17,
+  "quadrature": 7,
+  "quadrature_check": 9,
+  "vector_channels": 48,
+  "maximum_relative_quadrature_change": 4.218847493575595e-15,
+  "maximum_relative_linear_residual": 3.989744131614097e-15,
+  "runs": 24,
+  "python": "3.14.2",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sympy": "1.14.0",
+  "oracle": "Exact quadratic and cubic Taylor coefficients; constitutive energy; all component and monomial covariances.",
+  "note": "The energy is a(u,u), without the strain-energy factor 1/2. Sampled field is not divergence-free; nu=.49 is a material sensitivity check, not a locking-free claim."
+}
